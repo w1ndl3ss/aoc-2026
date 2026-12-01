@@ -8,7 +8,7 @@ import "core:strconv"
 
 main :: proc() {
 
-	input_bytes, oserror := os.read_entire_file("day-1/input-1.txt", context.temp_allocator)
+	input_bytes, oserror := os.read_entire_file("day-1/input.txt", context.temp_allocator)
 	assert(oserror == nil, "unable to read input")
 	input := string(input_bytes)
 	defer free_all(context.temp_allocator)
