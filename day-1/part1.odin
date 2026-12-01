@@ -1,4 +1,4 @@
-package aoc
+package aoc_01
 
 import "core:os"
 import "core:fmt"
